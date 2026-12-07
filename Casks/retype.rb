@@ -6,25 +6,25 @@ cask "retype" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "c88362d341252679f777e2b16f04aede7bb0057069a2f7b0a3636070e2029a75"
+      sha256 "268c3cb37d3cbed0a1607a20f8fabd4d773683b0fd111e0329a848202fe0b2f1"
       url "https://github.com/GF6599/retype/releases/download/v#{version}/retype_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7350a0d6757d2e5fe8f0a08a4748f8441e2dc7efda351ee1f30e3ce4421b7d9b"
+      sha256 "e06bbc353ecbb9b7ef0989e9be06aec7673a1d00a770d04edd075e1db630cf89"
       url "https://github.com/GF6599/retype/releases/download/v#{version}/retype_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6b758de01db56700dcac7360f0d5a54f5e30639d63f835ca57556183c590468a"
+      sha256 "ea4c356eeb364ab09d37859f5ac0ee7011ce8a32a21b72bce4e3b97deb0bf2c4"
       url "https://github.com/GF6599/retype/releases/download/v#{version}/retype_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "484ad73785a7677f08625acf0151b006195c5b5844dd3b094eb650631786d886"
+      sha256 "af615eaa9f4894e2d1047a6fa80fc440a28995528f476ff5a4e97e9020c1fcb2"
       url "https://github.com/GF6599/retype/releases/download/v#{version}/retype_#{version}_linux_amd64.tar.gz"
     end
   end
