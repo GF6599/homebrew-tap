@@ -6,25 +6,25 @@ cask "mdlive" do
     end
   end
 
-  version "0.3.1"
+  version "0.4.0"
 
   on_macos do
     on_arm do
-      sha256 "7306584ebfb30c64778ab3a99bed86edaf4f5c90809c3b49146b936e240b445a"
+      sha256 "9ea75e2c643f5ffd430ac224aa9268803994bb0da8357b887440760a464d5f1b"
       url "https://github.com/GF6599/mdlive/releases/download/v#{version}/mdlive_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d8f44ba7010cb2d639abf42de8cd2f99adc3c2c35db7c38dc69dcc8d2fbfd353"
+      sha256 "d40820140fbda5aebe4c0858395f62b17ccfb8cc8ca0c14411374dd25a44c742"
       url "https://github.com/GF6599/mdlive/releases/download/v#{version}/mdlive_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1ab55e08470c5633af02258ee212f907bf80f876f87667d53f103ba2ae71552a"
+      sha256 "6a7c219de2ba8267e9efd987eaf52b14f18ac99b3194167191dd6f4b984e1e7e"
       url "https://github.com/GF6599/mdlive/releases/download/v#{version}/mdlive_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8367a143eba15a881fc16f94331d8e418f9043638fc9921d49936b80f2bba71f"
+      sha256 "69c3610d33042a6c64ec929f3701220a8fdbd4bb4eb9bbd0bda99dc133591ded"
       url "https://github.com/GF6599/mdlive/releases/download/v#{version}/mdlive_#{version}_linux_amd64.tar.gz"
     end
   end
