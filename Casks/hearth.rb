@@ -6,25 +6,25 @@ cask "hearth" do
     end
   end
 
-  version "0.1.14"
+  version "0.1.15"
 
   on_macos do
     on_arm do
-      sha256 "7e979c7b5f8d466b83b16f1c1bce9300a42251199d7476dc1fa7d4d6d7c18620"
+      sha256 "1f8893f195375a05e96d6e815e3e068becf44ce5ddbe0b758dc5f19bf0a3c1e6"
       url "https://github.com/GF6599/hearth/releases/download/v#{version}/hearth_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "147f872e1d455fa1a2cadef9c214c3126aa7a2a4b9c7d47ee745fa9dc61fba1c"
+      sha256 "709d6297eb0b1c78a5a93adbbf9648d74796c33ce26e950ca072a4a865467519"
       url "https://github.com/GF6599/hearth/releases/download/v#{version}/hearth_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c3b1bc0f99079b864334d0b229e368ae79e0212bc1f1cd9ebba14cde87ab04f0"
+      sha256 "6c7dcc18172c0e81d295c12b597600a7d5d2553483378ff1a21fe1638599ce94"
       url "https://github.com/GF6599/hearth/releases/download/v#{version}/hearth_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "68770c2a4364f85801b99d43e83ad013484543b178a9066a6d84e0542fa33e4b"
+      sha256 "5a77c8cc082fa3928bd750b66f77bdda62d15b0415fbde179a99936daa082c25"
       url "https://github.com/GF6599/hearth/releases/download/v#{version}/hearth_#{version}_linux_amd64.tar.gz"
     end
   end
