@@ -6,25 +6,25 @@ cask "lazytimezone" do
     end
   end
 
-  version "0.8.7"
+  version "0.8.8"
 
   on_macos do
     on_arm do
-      sha256 "134f82321851626d33b16c027ce7db2af9b6f57648d1ffd310cfeee0f83801a5"
+      sha256 "21076f87ccd1d0f57a57a48346803667d839df15bd0182043a7b8b9563835b64"
       url "https://github.com/GF6599/lazytimezone/releases/download/v#{version}/lazytimezone_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "287304ba150db63767b67659e0192f2dc18881b8c322cfdd041cba2860113ca8"
+      sha256 "3380248c2b8af55338a99d2add518c3254ce276e8480f02d0e1068e448b9f9e7"
       url "https://github.com/GF6599/lazytimezone/releases/download/v#{version}/lazytimezone_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "93de0c7fd27ad33900b152403cdbb36f94a61be531e1a9013860a38e3f8dfcdb"
+      sha256 "2c51441d0e351f95c4466b0c0481b47b50415bc37cab68c50364d6495eb448aa"
       url "https://github.com/GF6599/lazytimezone/releases/download/v#{version}/lazytimezone_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8192ad591f44b65bc6a4eb26ff752c1cb7f1d5e7e8f6605375f4378f3be62658"
+      sha256 "7089f9e26ffa3cda998505366ad0fc3ddf3d7e16ef3a73ba0533e8e828f0b5b6"
       url "https://github.com/GF6599/lazytimezone/releases/download/v#{version}/lazytimezone_#{version}_linux_amd64.tar.gz"
     end
   end
