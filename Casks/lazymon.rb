@@ -6,25 +6,25 @@ cask "lazymon" do
     end
   end
 
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "ee33e64b5d63a7a5ce7009fa6a2c48609ee1035ab8ba9e626f50640a86a5b0a1"
+      sha256 "a34dbf2269ea7477fc426aa5c5521d08c1382729d4ac69f50dbd148c704f9194"
       url "https://github.com/GF6599/lazymon/releases/download/v#{version}/lazymon_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0a8a846fbaf38fc41f5288207b60aa21a2100528bbfecb04dbd27f648588494f"
+      sha256 "fdddf1733c33fb18b69e11c5a99998cf7cb49200b1fbb7fd46f195d2b8444c24"
       url "https://github.com/GF6599/lazymon/releases/download/v#{version}/lazymon_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "3fc5e65f53efd08c66b661b962c3007159a615e4e498c186bb4021a5155610e7"
+      sha256 "100b955b975686902e5a0ee87158d6ecbad84fe3904df575b47bbbfc949f8b45"
       url "https://github.com/GF6599/lazymon/releases/download/v#{version}/lazymon_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5a60db1dd931ce392842b6c451b0df40e43a71c4358b9b6e9f5d0e0afc98d650"
+      sha256 "4f416ce62fa8a9e2682cb2268def93a0e4332d22e920903f035d86769eb710af"
       url "https://github.com/GF6599/lazymon/releases/download/v#{version}/lazymon_#{version}_linux_amd64.tar.gz"
     end
   end
